@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Shalini! 👋
 
-<!--
-**shalinishalini06032007-wq/shalinishalini06032007-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | Flutter Developer 📱
 
-Here are some ideas to get you started:
+Passionate about building mobile applications.  
+Learning, exploring and growing one project at a time. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Tech Stack
+
+- Flutter & Dart
+- Firebase
+- Provider
+- Git & GitHub
+
+### 🚀 My Projects
+
+**ReCarePoint** *(In Progress)*  
+A Flutter application focused on service booking. Currently under development.
+
+**MentFind**  
+A tutor discovery and learning platform.
+
+### 🎯 My Goal
+
+To become a skilled Flutter App Developer and build meaningful mobile applications.
+
+### 📫 Connect With Me
+
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/shalini-j-89173a3a3/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BP401LVZuSYWpjfvWVOpfKg%3D%3D)
+- GitHub: [My GitHub](https://github.com/shalinishalini06032007-wq)
+
+---
+
+*Keep Coding. Keep Learning. Keep Growing.* 💙
